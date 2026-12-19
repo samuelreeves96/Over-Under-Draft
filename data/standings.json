@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:07+00:00",
+  "updated": "2026-12-19T18:23+00:00",
   "source": "ESPN",
   "teams": [
     {
@@ -274,336 +274,120 @@
     }
   ],
   "scoreboard": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "events": [
       {
-        "id": "401910133",
-        "date": "2026-12-19T00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
+        "id": "401910145",
+        "date": "2026-12-19T23:00Z",
+        "state": "pre",
+        "detail": "12/19 - 6:00 PM EST",
+        "completed": false,
         "teams": [
           {
             "homeAway": "away",
-            "name": "Thunder",
-            "abbr": "OKC",
-            "color": "007ac1",
-            "score": 109.0,
+            "name": "Trail Blazers",
+            "abbr": "POR",
+            "color": "e03a3e",
+            "score": 0.0,
             "winner": false,
-            "record": "14-13"
+            "record": "16-11"
           },
           {
             "homeAway": "home",
             "name": "Hornets",
             "abbr": "CHA",
             "color": "008ca8",
-            "score": 121.0,
-            "winner": true,
+            "score": 0.0,
+            "winner": false,
             "record": "9-17"
           }
         ]
       },
       {
-        "id": "401910135",
-        "date": "2026-12-19T00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Knicks",
-            "abbr": "NY",
-            "color": "1d428a",
-            "score": 105.0,
-            "winner": false,
-            "record": "15-13"
-          },
-          {
-            "homeAway": "home",
-            "name": "Wizards",
-            "abbr": "WSH",
-            "color": "e31837",
-            "score": 108.0,
-            "winner": true,
-            "record": "10-18"
-          }
-        ]
-      },
-      {
-        "id": "401910139",
-        "date": "2026-12-19T00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Warriors",
-            "abbr": "GS",
-            "color": "fdb927",
-            "score": 112.0,
-            "winner": false,
-            "record": "14-13"
-          },
-          {
-            "homeAway": "home",
-            "name": "Raptors",
-            "abbr": "TOR",
-            "color": "d91244",
-            "score": 115.0,
-            "winner": true,
-            "record": "11-16"
-          }
-        ]
-      },
-      {
-        "id": "401910136",
-        "date": "2026-12-19T00:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Jazz",
-            "abbr": "UTAH",
-            "color": "4e008e",
-            "score": 129.0,
-            "winner": false,
-            "record": "7-22"
-          },
-          {
-            "homeAway": "home",
-            "name": "Celtics",
-            "abbr": "BOS",
-            "color": "008348",
-            "score": 144.0,
-            "winner": true,
-            "record": "20-8"
-          }
-        ]
-      },
-      {
-        "id": "401910137",
-        "date": "2026-12-19T00:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
+        "id": "401910146",
+        "date": "2026-12-20T00:00Z",
+        "state": "pre",
+        "detail": "12/19 - 7:00 PM EST",
+        "completed": false,
         "teams": [
           {
             "homeAway": "away",
             "name": "Magic",
             "abbr": "ORL",
             "color": "0150b5",
-            "score": 101.0,
-            "winner": true,
+            "score": 0.0,
+            "winner": false,
             "record": "14-12"
           },
           {
             "homeAway": "home",
-            "name": "Nets",
-            "abbr": "BKN",
-            "color": "000000",
-            "score": 97.0,
+            "name": "Hawks",
+            "abbr": "ATL",
+            "color": "c8102e",
+            "score": 0.0,
             "winner": false,
-            "record": "9-18"
+            "record": "16-10"
           }
         ]
       },
       {
-        "id": "401910138",
-        "date": "2026-12-19T00:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Cavaliers",
-            "abbr": "CLE",
-            "color": "860038",
-            "score": 109.0,
-            "winner": false,
-            "record": "11-17"
-          },
-          {
-            "homeAway": "home",
-            "name": "Pistons",
-            "abbr": "DET",
-            "color": "1d428a",
-            "score": 118.0,
-            "winner": true,
-            "record": "16-11"
-          }
-        ]
-      },
-      {
-        "id": "401910134",
-        "date": "2026-12-19T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Clippers",
-            "abbr": "LAC",
-            "color": "12173f",
-            "score": 106.0,
-            "winner": false,
-            "record": "5-21"
-          },
-          {
-            "homeAway": "home",
-            "name": "Heat",
-            "abbr": "MIA",
-            "color": "98002e",
-            "score": 117.0,
-            "winner": true,
-            "record": "18-9"
-          }
-        ]
-      },
-      {
-        "id": "401910140",
-        "date": "2026-12-19T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Rockets",
-            "abbr": "HOU",
-            "color": "ce0e2d",
-            "score": 131.0,
-            "winner": true,
-            "record": "21-7"
-          },
-          {
-            "homeAway": "home",
-            "name": "Grizzlies",
-            "abbr": "MEM",
-            "color": "5d76a9",
-            "score": 104.0,
-            "winner": false,
-            "record": "19-10"
-          }
-        ]
-      },
-      {
-        "id": "401910141",
-        "date": "2026-12-19T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Suns",
-            "abbr": "PHX",
-            "color": "29127a",
-            "score": 119.0,
-            "winner": true,
-            "record": "13-14"
-          },
-          {
-            "homeAway": "home",
-            "name": "Bucks",
-            "abbr": "MIL",
-            "color": "00471b",
-            "score": 113.0,
-            "winner": false,
-            "record": "5-24"
-          }
-        ]
-      },
-      {
-        "id": "401910142",
-        "date": "2026-12-19T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Lakers",
-            "abbr": "LAL",
-            "color": "552583",
-            "score": 131.0,
-            "winner": true,
-            "record": "21-6"
-          },
-          {
-            "homeAway": "home",
-            "name": "Timberwolves",
-            "abbr": "MIN",
-            "color": "266092",
-            "score": 116.0,
-            "winner": false,
-            "record": "20-9"
-          }
-        ]
-      },
-      {
-        "id": "401910143",
-        "date": "2026-12-19T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Kings",
-            "abbr": "SAC",
-            "color": "5a2d81",
-            "score": 123.0,
-            "winner": true,
-            "record": "4-22"
-          },
-          {
-            "homeAway": "home",
-            "name": "Pelicans",
-            "abbr": "NO",
-            "color": "0a2240",
-            "score": 112.0,
-            "winner": false,
-            "record": "8-21"
-          }
-        ]
-      },
-      {
-        "id": "401910144",
-        "date": "2026-12-19T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
+        "id": "401910147",
+        "date": "2026-12-20T01:00Z",
+        "state": "pre",
+        "detail": "12/19 - 8:00 PM EST",
+        "completed": false,
         "teams": [
           {
             "homeAway": "away",
             "name": "Bulls",
             "abbr": "CHI",
             "color": "ce1141",
-            "score": 111.0,
-            "winner": true,
+            "score": 0.0,
+            "winner": false,
             "record": "12-15"
           },
           {
             "homeAway": "home",
-            "name": "Spurs",
-            "abbr": "SA",
-            "color": "000000",
-            "score": 107.0,
+            "name": "Mavericks",
+            "abbr": "DAL",
+            "color": "0064b1",
+            "score": 0.0,
             "winner": false,
-            "record": "23-6"
+            "record": "15-11"
+          }
+        ]
+      },
+      {
+        "id": "401910148",
+        "date": "2026-12-20T02:00Z",
+        "state": "pre",
+        "detail": "12/19 - 9:00 PM EST",
+        "completed": false,
+        "teams": [
+          {
+            "homeAway": "away",
+            "name": "Lakers",
+            "abbr": "LAL",
+            "color": "552583",
+            "score": 0.0,
+            "winner": false,
+            "record": "21-6"
+          },
+          {
+            "homeAway": "home",
+            "name": "Nuggets",
+            "abbr": "DEN",
+            "color": "0e2240",
+            "score": 0.0,
+            "winner": false,
+            "record": "14-11"
           }
         ]
       }
     ]
   },
   "injuries": {
-    "updated": "2026-12-19T14:09+00:00",
+    "updated": "2026-12-19T18:25+00:00",
     "season": 2027,
     "players": {
       "4397183": {

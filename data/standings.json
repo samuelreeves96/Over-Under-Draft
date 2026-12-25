@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:42+00:00",
+  "updated": "2026-12-25T15:42+00:00",
   "source": "ESPN",
   "teams": [
     {
@@ -274,417 +274,147 @@
     }
   ],
   "scoreboard": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "events": [
       {
-        "id": "401910172",
-        "date": "2026-12-24T00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Pistons",
-            "abbr": "DET",
-            "color": "1d428a",
-            "score": 102.0,
-            "winner": false,
-            "record": "17-13"
-          },
-          {
-            "homeAway": "home",
-            "name": "Hawks",
-            "abbr": "ATL",
-            "color": "c8102e",
-            "score": 129.0,
-            "winner": true,
-            "record": "18-11"
-          }
-        ]
-      },
-      {
-        "id": "401910173",
-        "date": "2026-12-24T00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Hornets",
-            "abbr": "CHA",
-            "color": "008ca8",
-            "score": 129.0,
-            "winner": true,
-            "record": "11-18"
-          },
-          {
-            "homeAway": "home",
-            "name": "Magic",
-            "abbr": "ORL",
-            "color": "0150b5",
-            "score": 114.0,
-            "winner": false,
-            "record": "15-14"
-          }
-        ]
-      },
-      {
-        "id": "401910174",
-        "date": "2026-12-24T00:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Cavaliers",
-            "abbr": "CLE",
-            "color": "860038",
-            "score": 125.0,
-            "winner": true,
-            "record": "14-17"
-          },
-          {
-            "homeAway": "home",
-            "name": "Wizards",
-            "abbr": "WSH",
-            "color": "e31837",
-            "score": 112.0,
-            "winner": false,
-            "record": "11-20"
-          }
-        ]
-      },
-      {
-        "id": "401910175",
-        "date": "2026-12-24T00:30Z",
-        "state": "post",
-        "detail": "Final/OT",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Trail Blazers",
-            "abbr": "POR",
-            "color": "e03a3e",
-            "score": 104.0,
-            "winner": false,
-            "record": "17-13"
-          },
-          {
-            "homeAway": "home",
-            "name": "Celtics",
-            "abbr": "BOS",
-            "color": "008348",
-            "score": 107.0,
-            "winner": true,
-            "record": "22-8"
-          }
-        ]
-      },
-      {
-        "id": "401910176",
-        "date": "2026-12-24T00:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
+        "id": "401909097",
+        "date": "2026-12-25T17:00Z",
+        "state": "pre",
+        "detail": "12/25 - 12:00 PM EST",
+        "completed": false,
         "teams": [
           {
             "homeAway": "away",
             "name": "Spurs",
             "abbr": "SA",
             "color": "000000",
-            "score": 94.0,
-            "winner": true,
+            "score": 0.0,
+            "winner": false,
             "record": "26-6"
-          },
-          {
-            "homeAway": "home",
-            "name": "Nets",
-            "abbr": "BKN",
-            "color": "000000",
-            "score": 90.0,
-            "winner": false,
-            "record": "11-19"
-          }
-        ]
-      },
-      {
-        "id": "401910177",
-        "date": "2026-12-24T00:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Bulls",
-            "abbr": "CHI",
-            "color": "ce1141",
-            "score": 143.0,
-            "winner": true,
-            "record": "13-17"
-          },
-          {
-            "homeAway": "home",
-            "name": "Heat",
-            "abbr": "MIA",
-            "color": "98002e",
-            "score": 110.0,
-            "winner": false,
-            "record": "20-10"
-          }
-        ]
-      },
-      {
-        "id": "401910178",
-        "date": "2026-12-24T00:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Jazz",
-            "abbr": "UTAH",
-            "color": "4e008e",
-            "score": 127.0,
-            "winner": true,
-            "record": "8-23"
           },
           {
             "homeAway": "home",
             "name": "Knicks",
             "abbr": "NY",
             "color": "1d428a",
-            "score": 114.0,
+            "score": 0.0,
             "winner": false,
             "record": "15-15"
           }
         ]
       },
       {
-        "id": "401910179",
-        "date": "2026-12-24T00:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
+        "id": "401909098",
+        "date": "2026-12-25T19:30Z",
+        "state": "pre",
+        "detail": "12/25 - 2:30 PM EST",
+        "completed": false,
         "teams": [
           {
             "homeAway": "away",
-            "name": "Rockets",
-            "abbr": "HOU",
-            "color": "ce0e2d",
-            "score": 124.0,
-            "winner": true,
-            "record": "22-8"
+            "name": "Heat",
+            "abbr": "MIA",
+            "color": "98002e",
+            "score": 0.0,
+            "winner": false,
+            "record": "20-10"
           },
           {
             "homeAway": "home",
+            "name": "Celtics",
+            "abbr": "BOS",
+            "color": "008348",
+            "score": 0.0,
+            "winner": false,
+            "record": "22-8"
+          }
+        ]
+      },
+      {
+        "id": "401909099",
+        "date": "2026-12-25T22:00Z",
+        "state": "pre",
+        "detail": "12/25 - 5:00 PM EST",
+        "completed": false,
+        "teams": [
+          {
+            "homeAway": "away",
             "name": "76ers",
             "abbr": "PHI",
             "color": "1d428a",
-            "score": 97.0,
+            "score": 0.0,
             "winner": false,
             "record": "19-11"
-          }
-        ]
-      },
-      {
-        "id": "401910180",
-        "date": "2026-12-24T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Raptors",
-            "abbr": "TOR",
-            "color": "d91244",
-            "score": 104.0,
-            "winner": false,
-            "record": "12-18"
-          },
-          {
-            "homeAway": "home",
-            "name": "Grizzlies",
-            "abbr": "MEM",
-            "color": "5d76a9",
-            "score": 141.0,
-            "winner": true,
-            "record": "21-11"
-          }
-        ]
-      },
-      {
-        "id": "401910181",
-        "date": "2026-12-24T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Timberwolves",
-            "abbr": "MIN",
-            "color": "266092",
-            "score": 104.0,
-            "winner": true,
-            "record": "21-10"
-          },
-          {
-            "homeAway": "home",
-            "name": "Bucks",
-            "abbr": "MIL",
-            "color": "00471b",
-            "score": 96.0,
-            "winner": false,
-            "record": "5-27"
-          }
-        ]
-      },
-      {
-        "id": "401910182",
-        "date": "2026-12-24T01:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Thunder",
-            "abbr": "OKC",
-            "color": "007ac1",
-            "score": 108.0,
-            "winner": true,
-            "record": "16-14"
-          },
-          {
-            "homeAway": "home",
-            "name": "Pelicans",
-            "abbr": "NO",
-            "color": "0a2240",
-            "score": 98.0,
-            "winner": false,
-            "record": "8-24"
-          }
-        ]
-      },
-      {
-        "id": "401910183",
-        "date": "2026-12-24T02:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Pacers",
-            "abbr": "IND",
-            "color": "0c2340",
-            "score": 111.0,
-            "winner": true,
-            "record": "13-17"
-          },
-          {
-            "homeAway": "home",
-            "name": "Suns",
-            "abbr": "PHX",
-            "color": "29127a",
-            "score": 82.0,
-            "winner": false,
-            "record": "15-15"
-          }
-        ]
-      },
-      {
-        "id": "401910184",
-        "date": "2026-12-24T03:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
-        "teams": [
-          {
-            "homeAway": "away",
-            "name": "Nuggets",
-            "abbr": "DEN",
-            "color": "0e2240",
-            "score": 132.0,
-            "winner": true,
-            "record": "16-12"
           },
           {
             "homeAway": "home",
             "name": "Lakers",
             "abbr": "LAL",
             "color": "552583",
-            "score": 110.0,
+            "score": 0.0,
             "winner": false,
             "record": "23-7"
           }
         ]
       },
       {
-        "id": "401910185",
-        "date": "2026-12-24T03:00Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
+        "id": "401909100",
+        "date": "2026-12-26T01:00Z",
+        "state": "pre",
+        "detail": "12/25 - 8:00 PM EST",
+        "completed": false,
         "teams": [
           {
             "homeAway": "away",
-            "name": "Mavericks",
-            "abbr": "DAL",
-            "color": "0064b1",
-            "score": 117.0,
-            "winner": true,
-            "record": "18-11"
+            "name": "Thunder",
+            "abbr": "OKC",
+            "color": "007ac1",
+            "score": 0.0,
+            "winner": false,
+            "record": "16-14"
           },
           {
             "homeAway": "home",
-            "name": "Kings",
-            "abbr": "SAC",
-            "color": "5a2d81",
-            "score": 111.0,
+            "name": "Timberwolves",
+            "abbr": "MIN",
+            "color": "266092",
+            "score": 0.0,
             "winner": false,
-            "record": "4-25"
+            "record": "21-10"
           }
         ]
       },
       {
-        "id": "401910186",
-        "date": "2026-12-24T03:30Z",
-        "state": "post",
-        "detail": "Final",
-        "completed": true,
+        "id": "401909101",
+        "date": "2026-12-26T03:30Z",
+        "state": "pre",
+        "detail": "12/25 - 10:30 PM EST",
+        "completed": false,
         "teams": [
           {
             "homeAway": "away",
-            "name": "Warriors",
-            "abbr": "GS",
-            "color": "fdb927",
-            "score": 109.0,
+            "name": "Nuggets",
+            "abbr": "DEN",
+            "color": "0e2240",
+            "score": 0.0,
             "winner": false,
-            "record": "15-15"
+            "record": "16-12"
           },
           {
             "homeAway": "home",
-            "name": "Clippers",
-            "abbr": "LAC",
-            "color": "12173f",
-            "score": 114.0,
-            "winner": true,
-            "record": "6-23"
+            "name": "Warriors",
+            "abbr": "GS",
+            "color": "fdb927",
+            "score": 0.0,
+            "winner": false,
+            "record": "15-15"
           }
         ]
       }
     ]
   },
   "injuries": {
-    "updated": "2026-12-24T15:43+00:00",
+    "updated": "2026-12-25T15:44+00:00",
     "season": 2027,
     "players": {
       "4397183": {
@@ -802,9 +532,9 @@
         "status": "out",
         "label": "Out",
         "injury": "Teeth Surgery",
-        "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-        "since": "2026-12-23",
-        "returnDate": "2026-12-25",
+        "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-28",
         "teamGp": 30,
         "bpm": -5.9,
         "mpg": 3.0,
@@ -1133,6 +863,24 @@
         "gp": 22,
         "basis": "blend"
       },
+      "4592427": {
+        "id": "4592427",
+        "name": "Spencer Jones",
+        "short": "S. Jones",
+        "pos": "F",
+        "team": "Nuggets",
+        "status": "out",
+        "label": "Out",
+        "injury": "Left Thumb Sprain",
+        "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+        "since": "2026-12-25",
+        "returnDate": "2026-12-27",
+        "teamGp": 28,
+        "bpm": -4.5,
+        "mpg": 16.6,
+        "gp": 13,
+        "basis": "blend"
+      },
       "4698719": {
         "id": "4698719",
         "name": "Trevon Brazile",
@@ -1142,14 +890,32 @@
         "status": "out",
         "label": "Out",
         "injury": "Right Thumb Sprain",
-        "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
-        "since": "2026-12-23",
-        "returnDate": "2026-12-25",
+        "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
+        "since": "2026-12-25",
+        "returnDate": "2026-12-27",
         "teamGp": 28,
         "bpm": -2.4,
         "mpg": 18.0,
         "gp": 25,
         "basis": "this season"
+      },
+      "3978": {
+        "id": "3978",
+        "name": "DeMar DeRozan",
+        "short": "D. DeRozan",
+        "pos": "G",
+        "team": "Nuggets",
+        "status": "out",
+        "label": "Out",
+        "injury": "Personal",
+        "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+        "since": "2026-12-24",
+        "returnDate": "2027-01-02",
+        "teamGp": 28,
+        "bpm": -1.4,
+        "mpg": 20.7,
+        "gp": 26,
+        "basis": "blend"
       },
       "4433621": {
         "id": "4433621",
@@ -1214,13 +980,49 @@
         "status": "out",
         "label": "Out",
         "injury": "Left Knee Soreness",
-        "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
-        "since": "2026-12-23",
-        "returnDate": "2026-12-25",
+        "comment": "Melton (knee) has been ruled out for Friday's game against Denver.",
+        "since": "2026-12-25",
+        "returnDate": "2026-12-27",
         "teamGp": 30,
         "bpm": -0.3,
         "mpg": 23.2,
         "gp": 24,
+        "basis": "blend"
+      },
+      "6589": {
+        "id": "6589",
+        "name": "Draymond Green",
+        "short": "D. Green",
+        "pos": "F",
+        "team": "Warriors",
+        "status": "out",
+        "label": "Out",
+        "injury": "Left Abdomen",
+        "comment": "Green (abdomen) is probable for Friday's game against the Nuggets.",
+        "since": "2026-12-25",
+        "returnDate": "2026-12-25",
+        "teamGp": 30,
+        "bpm": -2.9,
+        "mpg": 26.1,
+        "gp": 22,
+        "basis": "blend"
+      },
+      "3975": {
+        "id": "3975",
+        "name": "Stephen Curry",
+        "short": "S. Curry",
+        "pos": "G",
+        "team": "Warriors",
+        "status": "dtd",
+        "label": "Day-To-Day",
+        "injury": "Right Elbow",
+        "comment": "Curry (elbow) is questionable for Friday's game against Denver.",
+        "since": "2026-12-25",
+        "returnDate": "2026-12-25",
+        "teamGp": 30,
+        "bpm": 11.0,
+        "mpg": 28.2,
+        "gp": 17,
         "basis": "blend"
       },
       "4432171": {
@@ -1367,6 +1169,24 @@
         "gp": 1,
         "basis": "blend"
       },
+      "4396907": {
+        "id": "4396907",
+        "name": "Darius Garland",
+        "short": "D. Garland",
+        "pos": "G",
+        "team": "Clippers",
+        "status": "dtd",
+        "label": "Day-To-Day",
+        "injury": "Ankle Not Specified",
+        "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-26",
+        "teamGp": 29,
+        "bpm": 0.0,
+        "mpg": 31.4,
+        "gp": 28,
+        "basis": "blend"
+      },
       "5254165": {
         "id": "5254165",
         "name": "Keaton Wagler",
@@ -1445,12 +1265,12 @@
         "short": "L. Doncic",
         "pos": "G",
         "team": "Lakers",
-        "status": "dtd",
-        "label": "Day-To-Day",
-        "injury": "Right Quadriceps Bruise",
-        "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-        "since": "2026-12-24",
-        "returnDate": "2026-12-25",
+        "status": "out",
+        "label": "Out",
+        "injury": "Right Quadriceps",
+        "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+        "since": "2026-12-25",
+        "returnDate": "2026-12-27",
         "teamGp": 30,
         "bpm": 11.3,
         "mpg": 35.9,
@@ -1653,6 +1473,24 @@
         "gp": 19,
         "basis": "blend"
       },
+      "3934673": {
+        "id": "3934673",
+        "name": "Donte DiVincenzo",
+        "short": "D. DiVincenzo",
+        "pos": "G",
+        "team": "Timberwolves",
+        "status": "out",
+        "label": "Out",
+        "injury": "Right Achilles Surgery",
+        "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-25",
+        "teamGp": 31,
+        "bpm": -0.4,
+        "mpg": 30.4,
+        "gp": 0,
+        "basis": "last season"
+      },
       "4432847": {
         "id": "4432847",
         "name": "Terrence Shannon Jr.",
@@ -1662,13 +1500,67 @@
         "status": "out",
         "label": "Out",
         "injury": "Left Wrist Bruise",
-        "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-        "since": "2026-12-23",
-        "returnDate": "2026-12-25",
+        "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-27",
         "teamGp": 31,
         "bpm": -2.5,
         "mpg": 24.8,
         "gp": 23,
+        "basis": "blend"
+      },
+      "4592492": {
+        "id": "4592492",
+        "name": "Bones Hyland",
+        "short": "B. Hyland",
+        "pos": "G",
+        "team": "Timberwolves",
+        "status": "out",
+        "label": "Out",
+        "injury": "Right Ankle Sprain",
+        "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-27",
+        "teamGp": 31,
+        "bpm": 3.5,
+        "mpg": 17.7,
+        "gp": 29,
+        "basis": "blend"
+      },
+      "5279133": {
+        "id": "5279133",
+        "name": "Joan Beringer",
+        "short": "J. Beringer",
+        "pos": "F",
+        "team": "Timberwolves",
+        "status": "out",
+        "label": "Out",
+        "injury": "Left Knee Sprain",
+        "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-27",
+        "teamGp": 31,
+        "bpm": -0.3,
+        "mpg": 17.5,
+        "gp": 25,
+        "basis": "blend"
+      },
+      "4433247": {
+        "id": "4433247",
+        "name": "Jonathan Kuminga",
+        "short": "J. Kuminga",
+        "pos": "F",
+        "team": "Timberwolves",
+        "status": "dtd",
+        "label": "Day-To-Day",
+        "injury": "Foot",
+        "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-25",
+        "teamGp": 31,
+        "bpm": -2.3,
+        "mpg": 32.3,
+        "gp": 30,
         "basis": "blend"
       },
       "4594268": {
@@ -1680,49 +1572,13 @@
         "status": "out",
         "label": "Out",
         "injury": "Right Knee Surgery",
-        "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-        "since": "2026-12-20",
-        "returnDate": "2026-12-28",
+        "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+        "since": "2026-12-24",
+        "returnDate": "2027-01-18",
         "teamGp": 31,
         "bpm": 6.3,
         "mpg": 33.8,
         "gp": 4,
-        "basis": "blend"
-      },
-      "3934673": {
-        "id": "3934673",
-        "name": "Donte DiVincenzo",
-        "short": "D. DiVincenzo",
-        "pos": "G",
-        "team": "Timberwolves",
-        "status": "out",
-        "label": "Out",
-        "injury": "Right Achilles Surgery",
-        "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-        "since": "2026-12-20",
-        "returnDate": "2027-01-03",
-        "teamGp": 31,
-        "bpm": -0.4,
-        "mpg": 30.4,
-        "gp": 0,
-        "basis": "last season"
-      },
-      "5279133": {
-        "id": "5279133",
-        "name": "Joan Beringer",
-        "short": "J. Beringer",
-        "pos": "F",
-        "team": "Timberwolves",
-        "status": "out",
-        "label": "Out",
-        "injury": "Left Knee Sprain",
-        "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-        "since": "2026-12-16",
-        "returnDate": "2026-12-27",
-        "teamGp": 31,
-        "bpm": -0.3,
-        "mpg": 17.5,
-        "gp": 25,
         "basis": "blend"
       },
       "4395628": {
@@ -1788,9 +1644,9 @@
         "status": "out",
         "label": "Out",
         "injury": "Left Groin",
-        "comment": "McBride (groin) won't play in Wednesday's game against the Jazz.",
-        "since": "2026-12-22",
-        "returnDate": "2026-12-25",
+        "comment": "McBride (groin) won't play in Friday's game against the Spurs.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-27",
         "teamGp": 30,
         "bpm": -1.0,
         "mpg": 18.0,
@@ -1806,9 +1662,9 @@
         "status": "out",
         "label": "Out",
         "injury": "Right Calf",
-        "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
-        "since": "2026-12-22",
-        "returnDate": "2026-12-25",
+        "comment": "Shamet (calf) won't play Friday against the Spurs.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-27",
         "teamGp": 30,
         "bpm": -2.1,
         "mpg": 28.4,
@@ -1833,24 +1689,6 @@
         "gp": 16,
         "basis": "blend"
       },
-      "2528426": {
-        "id": "2528426",
-        "name": "Jordan Clarkson",
-        "short": "J. Clarkson",
-        "pos": "G",
-        "team": "Knicks",
-        "status": "out",
-        "label": "Out",
-        "injury": "Right Foot Plantar Fasciitis",
-        "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-        "since": "2026-12-16",
-        "returnDate": "2026-12-25",
-        "teamGp": 30,
-        "bpm": -4.0,
-        "mpg": 9.6,
-        "gp": 13,
-        "basis": "blend"
-      },
       "4432823": {
         "id": "4432823",
         "name": "Jaylin Williams",
@@ -1860,31 +1698,13 @@
         "status": "out",
         "label": "Out",
         "injury": "Illness",
-        "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
-        "since": "2026-12-23",
-        "returnDate": "2026-12-25",
+        "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+        "since": "2026-12-24",
+        "returnDate": "2026-12-27",
         "teamGp": 30,
         "bpm": -1.1,
         "mpg": 17.2,
         "gp": 12,
-        "basis": "blend"
-      },
-      "2991350": {
-        "id": "2991350",
-        "name": "Alex Caruso",
-        "short": "A. Caruso",
-        "pos": "G",
-        "team": "Thunder",
-        "status": "out",
-        "label": "Out",
-        "injury": "Left Ankle Sprain",
-        "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-        "since": "2026-12-23",
-        "returnDate": "2026-12-25",
-        "teamGp": 30,
-        "bpm": 0.4,
-        "mpg": 21.5,
-        "gp": 20,
         "basis": "blend"
       },
       "4900671": {
@@ -2099,17 +1919,35 @@
         "bpm": null,
         "noStats": true
       },
+      "5105637": {
+        "id": "5105637",
+        "name": "Adem Bona",
+        "short": "A. Bona",
+        "pos": "C",
+        "team": "76ers",
+        "status": "dtd",
+        "label": "Day-To-Day",
+        "injury": "Right Hamstring Soreness",
+        "comment": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+        "since": "2026-12-25",
+        "returnDate": "2026-12-25",
+        "teamGp": 30,
+        "bpm": -4.6,
+        "mpg": 14.5,
+        "gp": 22,
+        "basis": "blend"
+      },
       "1966": {
         "id": "1966",
         "name": "LeBron James",
         "short": "L. James",
         "pos": "F",
         "team": "76ers",
-        "status": "out",
-        "label": "Out",
+        "status": "dtd",
+        "label": "Day-To-Day",
         "injury": "Back",
-        "comment": "James (back) won't play in Wednesday's game against the Rockets.",
-        "since": "2026-12-22",
+        "comment": "James (back) is probable for Friday's game against the Lakers.",
+        "since": "2026-12-25",
         "returnDate": "2026-12-25",
         "teamGp": 30,
         "bpm": 3.8,
@@ -3850,25 +3688,6 @@
         "basis": "blend",
         "returnedOn": "2026-12-19"
       },
-      "4592427": {
-        "id": "4592427",
-        "name": "Spencer Jones",
-        "short": "S. Jones",
-        "pos": "F",
-        "team": "Nuggets",
-        "status": "returned",
-        "label": "Out",
-        "injury": "Left Thumb Sprain",
-        "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
-        "since": "2026-12-17",
-        "returnDate": "2026-12-23",
-        "teamGp": 28,
-        "bpm": -4.5,
-        "mpg": 16.6,
-        "gp": 13,
-        "basis": "blend",
-        "returnedOn": "2026-12-19"
-      },
       "5093267": {
         "id": "5093267",
         "name": "Collin Murray-Boyles",
@@ -4116,25 +3935,6 @@
         "basis": "this season",
         "returnedOn": "2026-12-23"
       },
-      "4396907": {
-        "id": "4396907",
-        "name": "Darius Garland",
-        "short": "D. Garland",
-        "pos": "G",
-        "team": "Clippers",
-        "status": "returned",
-        "label": "Out",
-        "injury": "Rest",
-        "comment": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
-        "since": "2026-12-21",
-        "returnDate": "2026-12-23",
-        "teamGp": 29,
-        "bpm": 0.0,
-        "mpg": 31.4,
-        "gp": 28,
-        "basis": "blend",
-        "returnedOn": "2026-12-23"
-      },
       "3134907": {
         "id": "3134907",
         "name": "Kyle Kuzma",
@@ -4192,24 +3992,43 @@
         "basis": "blend",
         "returnedOn": "2026-12-23"
       },
-      "6589": {
-        "id": "6589",
-        "name": "Draymond Green",
-        "short": "D. Green",
-        "pos": "F",
-        "team": "Warriors",
+      "2528426": {
+        "id": "2528426",
+        "name": "Jordan Clarkson",
+        "short": "J. Clarkson",
+        "pos": "G",
+        "team": "Knicks",
         "status": "returned",
         "label": "Out",
-        "injury": "Abdomen",
-        "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
-        "since": "2026-12-22",
-        "returnDate": "2026-12-23",
+        "injury": "Right Foot Plantar Fasciitis",
+        "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
+        "since": "2026-12-16",
+        "returnDate": "2026-12-25",
         "teamGp": 30,
-        "bpm": -2.9,
-        "mpg": 26.1,
-        "gp": 22,
+        "bpm": -4.0,
+        "mpg": 9.6,
+        "gp": 13,
         "basis": "blend",
-        "returnedOn": "2026-12-24"
+        "returnedOn": "2026-12-25"
+      },
+      "2991350": {
+        "id": "2991350",
+        "name": "Alex Caruso",
+        "short": "A. Caruso",
+        "pos": "G",
+        "team": "Thunder",
+        "status": "returned",
+        "label": "Out",
+        "injury": "Left Ankle Sprain",
+        "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
+        "since": "2026-12-23",
+        "returnDate": "2026-12-25",
+        "teamGp": 30,
+        "bpm": 0.4,
+        "mpg": 21.5,
+        "gp": 20,
+        "basis": "blend",
+        "returnedOn": "2026-12-25"
       }
     },
     "schedules": {
@@ -10040,6 +9859,54 @@
         "name": "Draymond Green",
         "short": "D. Green",
         "team": "Warriors"
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "out",
+        "id": "3978",
+        "name": "DeMar DeRozan",
+        "short": "D. DeRozan",
+        "team": "Nuggets"
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "out",
+        "id": "4592427",
+        "name": "Spencer Jones",
+        "short": "S. Jones",
+        "team": "Nuggets"
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "out",
+        "id": "6589",
+        "name": "Draymond Green",
+        "short": "D. Green",
+        "team": "Warriors"
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "out",
+        "id": "3945274",
+        "name": "Luka Doncic",
+        "short": "L. Doncic",
+        "team": "Lakers"
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "returned",
+        "id": "2528426",
+        "name": "Jordan Clarkson",
+        "short": "J. Clarkson",
+        "team": "Knicks"
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "returned",
+        "id": "2991350",
+        "name": "Alex Caruso",
+        "short": "A. Caruso",
+        "team": "Thunder"
       }
     ]
   }
